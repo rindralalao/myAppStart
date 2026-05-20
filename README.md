@@ -28,7 +28,9 @@ npm install
 4. Lancer l'application :
 
 ```bash
-npm run dev
+npm run devnpm install -g firebase-tools
+# ou sans installation globale
+npx firebase --version
 ```
 
 ## Configuration Firebase
